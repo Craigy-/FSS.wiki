@@ -1,1 +1,1 @@
-Welcome to the FSS wiki!
+1. [Commit's naming agreement (Соглашение о наименовании коммитов и пул реквестов)](Commit's-naming-agreement)
