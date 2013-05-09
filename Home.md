@@ -1,1 +1,1 @@
-1. [Commit's naming agreement (Соглашение о наименовании коммитов и пул реквестов)](Commit's-naming-agreement)
+1. [Commit's naming agreement (Соглашение о наименовании коммитов и пул реквестов)](wiki/Commit's-naming-agreement)
