@@ -19,8 +19,8 @@ It only needs for update commits of FSS examples.
 ### Frequently used commit's names for simple copy/paste
 * `Add: European championships 2012/2013.`
 * `Add: UEFA Champions League 2012/2013.`
-* `Add: Complete results 2012-2013.`
-* `Update: Complete results 2012-2013.`
+* `Add: Complete results 2012/2013.`
+* `Update: Complete results 2012/2013.`
 * `Update: European championships 2012/2013 (England: Round 30, Spain: Round 28, Germany: Round 26, Italy: Round 29).`
 * `Update: European championships 2012/2013 (England: duplicate names fix).`
 * `Update: Russian championship 2012/2013 (Round 27).`
