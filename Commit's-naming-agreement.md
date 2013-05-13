@@ -31,7 +31,7 @@ It only needs for update commits of FSS examples.
 * `Update: UEFA Europa League 2012/2013 (Round of 32: 1st leg).`
 * `Update: UEFA Champions League 2012/2013 (Groups A, B, C, D: Round 3).`
 * `Update: UEFA Europa League 2012/2013 (Group A: Round 1).`
-* `Update: European qualifying tournament (23.03.2013).`
+* `Update: European qualifying tournaments (23.03.2013).`
 
 ### Pull requests
 Pull requests must contain only the first two parts of the commit's name, such as:
