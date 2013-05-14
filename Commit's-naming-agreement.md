@@ -21,7 +21,7 @@ It only needs for update commits of FSS examples.
 * `Add: UEFA Champions League 2012/2013.`
 * `Add: Complete results 2012/2013.`
 * `Update: Complete results 2012/2013.`
-* `Update: European championships 2012/2013 (England: Round 30, Spain: Round 28, Germany: Round 26, Italy: Round 29).`
+* `Update: European championships 2012/2013 (England: Round 30, Spain: Round 28, Germany: Rounds 26-27, Italy: Round 29).`
 * `Update: European championships 2012/2013 (England: duplicate names fix).`
 * `Update: Russian championship 2012/2013 (Round 27).`
 * `Update: Russian championship 2012/2013 (Duplicate name fix).`
