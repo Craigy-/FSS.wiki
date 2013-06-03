@@ -24,7 +24,9 @@ It only needs for update commits of FSS examples.
 * `Update: European championships 2012/2013 (England: Round 30, Spain: Round 28, Germany: Rounds 26-27, Italy: Round 29).`
 * `Update: European championships 2012/2013 (England: duplicate names fix).`
 * `Update: Russian championship 2012/2013 (Round 27).`
+* `Update: Russian championship 2012/2013 (Play-offs).`
 * `Update: Russian championship 2012/2013 (Duplicate name fix).`
+* `Update: Russian championship 2012/2013 (Add new icon for SKA-Energiya).`
 * `Update: UEFA Champions League 2012/2013 (Semi-final: 1st leg).`
 * `Update: UEFA Europa League 2012/2013 (Quarter-finals: 2nd leg).`
 * `Update: UEFA Champions League 2012/2013 (Round of 16: 2nd leg).`
