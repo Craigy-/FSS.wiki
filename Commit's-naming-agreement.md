@@ -22,7 +22,7 @@ Add: European championships 2013/2014.
 Add: UEFA Champions League 2013/2014.
 Add: Complete results 2013/2014.
 Update: Complete results 2013/2014.
-Update: European championships 2013/2014 (England: Rounds 1-2; Spain: SuperCup 2013, Round 28).
+Update: European championships 2013/2014 (England: Rounds 1-2; Spain: Super Cup 2013, Round 28).
 Update: European championships 2013/2014 (England: Round 30; Spain: Round 28; Germany: Rounds 26-27; Italy: Round 29; France: Round 30; Portugal: Round 16).
 Update: European championships 2013/2014 (England: duplicate names fix).
 Update: Russian championship 2013/2014 (Round 27).
