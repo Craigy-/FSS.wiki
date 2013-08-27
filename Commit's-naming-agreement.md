@@ -2,12 +2,12 @@ We use following commit's naming structure for FSS examples and result's files (
 
 One commit should affect only one file.
 
-Commit's naming must start with action that it determines:
+Commit's name must start with action that it determines:
 * `Add:`
 * `Update:`
 * `Remove:`
 
-After that you must to write unique name of file to which your commit refers, for example:
+After that you must to write unique filename to which your commit refers, for example:
 ```
 European championships 2012/2013
 ```
