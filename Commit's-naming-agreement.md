@@ -1,8 +1,8 @@
-We use following commit's name structure for FSS examples and result's files (you can find all of them in `gh-pages` branch).
+We use following commit's naming structure for FSS examples and result's files (you can find all of them in `gh-pages` branch).
 
 One commit should affect only one file.
 
-Commit must start with action that it determines:
+Commit's naming must start with action that it determines:
 * `Add:`
 * `Update:`
 * `Remove:`
