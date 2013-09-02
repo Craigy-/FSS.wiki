@@ -37,6 +37,7 @@ Update: UEFA Champions League 2013/2014 (Round of 16: 2nd leg).
 Update: UEFA Europa League 2013/2014 (Round of 32: 1st leg).
 Update: UEFA Champions League 2013/2014 (Groups A, B, C, D: Round 3).
 Update: UEFA Europa League 2013/2014 (Group A: Round 1).
+Update: UEFA Europa League 2013/2014 (Add new icons).
 Update: European qualifying tournaments (23.03.2013).
 ```
 
