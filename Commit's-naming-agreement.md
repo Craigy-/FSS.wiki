@@ -34,7 +34,7 @@ Update: Russian championship 2013/2014 (Add new icon for SKA-Energiya).
 Update: UEFA Champions League 2013/2014 (Semi-final: 1st leg).
 Update: UEFA Europa League 2013/2014 (Quarter-finals: 2nd leg).
 Update: UEFA Champions League 2013/2014 (Round of 16: 2nd leg).
-Update: UEFA Europa League 2013/2014 (Round of 32: 1st leg).
+Update: UEFA Europa League 2013/2014 (Round 1).
 Update: UEFA Champions League 2013/2014 (Groups A, B, C, D: Round 3).
 Update: UEFA Europa League 2013/2014 (Group A: Round 1).
 Update: UEFA Europa League 2013/2014 (Add new icons).
