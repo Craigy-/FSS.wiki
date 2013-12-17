@@ -1,1 +1,1 @@
-1. [Commit's naming agreement for FSS examples and result's files (Соглашение о наименовании коммитов и пул реквестов при редактировании примеров FSS и файлов-результатов)](wiki/Commit's-naming-agreement)
+1. [Commit's naming agreement for FSS examples and result's files (Соглашение о наименовании коммитов и пул реквестов при редактировании примеров FSS и файлов-результатов)](wiki/Commit's-naming-agreement-for-FSS-examples-and-result's-files)
