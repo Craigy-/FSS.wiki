@@ -18,7 +18,7 @@ And last of all you provide information about what exactly changed (putting this
 ```
 It only needs for update commits of FSS examples.
 
-### Frequently used commit's names for simple copy/paste
+### Frequently used commit's examples for simple copy/paste
 ```
 Add: European championships 2013/2014.
 Add: UEFA Champions League 2013/2014.
