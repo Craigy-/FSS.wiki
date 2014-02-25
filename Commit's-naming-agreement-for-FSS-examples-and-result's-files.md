@@ -22,6 +22,7 @@ It only needs for update commits of FSS examples.
 ```
 Add: European championships 2013/2014.
 Add: UEFA Champions League 2013/2014.
+Add: European qualifying tournaments (UEFA Euro 2016).
 Add: Complete results 2013/2014.
 Update: Complete results 2013/2014.
 Update: European championships 2013/2014 (England: Rounds 1-2; Spain: Super Cup 2013, Round 28).
