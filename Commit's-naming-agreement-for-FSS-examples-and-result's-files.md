@@ -9,7 +9,7 @@ Commit's name must start with action that it determines:
 
 After that you must to write unique filename to which your commit refers, for example:
 ```
-European championships 2012/2013
+European championships 2014/2015
 ```
 
 And last of all you provide information about what exactly changed (putting this text in brackets), like:
@@ -20,33 +20,33 @@ It only needs for update commits of FSS examples.
 
 ### Frequently used commit's examples for simple copy/paste
 ```
-Add: European championships 2013/2014.
-Add: UEFA Champions League 2013/2014.
+Add: European championships 2014/2015.
+Add: UEFA Champions League 2014/2015.
 Add: European qualifying tournaments (UEFA Euro 2016).
-Add: Complete results 2013/2014.
-Update: Complete results 2013/2014.
-Update: European championships 2013/2014 (England: Rounds 1-2; Spain: Super Cup 2013, Round 28).
-Update: European championships 2013/2014 (England: Round 30; Spain: Round 28; Germany: Rounds 26-27; Italy: Round 29; France: Round 30; Portugal: Round 16).
-Update: European championships 2013/2014 (England: duplicate names fix).
-Update: Russian championship 2013/2014 (Round 27).
-Update: Russian championship 2013/2014 (Play-offs).
-Update: Russian championship 2013/2014 (Duplicate name fix).
-Update: Russian championship 2013/2014 (Add new icon for SKA-Energiya).
-Update: UEFA Champions League 2013/2014 (Semi-final: 1st leg).
-Update: UEFA Europa League 2013/2014 (Quarter-finals: 2nd leg).
-Update: UEFA Champions League 2013/2014 (Round of 16: 2nd leg).
-Update: UEFA Europa League 2013/2014 (Round 1).
-Update: UEFA Champions League 2013/2014 (Groups A, B, C, D: Round 3).
-Update: UEFA Europa League 2013/2014 (Group A: Round 1).
-Update: UEFA Europa League 2013/2014 (Add new icons).
-Update: European qualifying tournaments (23.03.2013).
-Update: UEFA Euro 2014 (Group A: Round 1).
-Update: FIFA World Cup 2016 (Final).
+Add: Complete results 2014/2015.
+Update: Complete results 2014/2015.
+Update: European championships 2014/2015 (England: Rounds 1-2; Spain: Super Cup 2013, Round 28).
+Update: European championships 2014/2015 (England: Round 30; Spain: Round 28; Germany: Rounds 26-27; Italy: Round 29; France: Round 30; Portugal: Round 16).
+Update: European championships 2014/2015 (England: duplicate names fix).
+Update: Russian championship 2014/2015 (Round 27).
+Update: Russian championship 2014/2015 (Play-offs).
+Update: Russian championship 2014/2015 (Duplicate name fix).
+Update: Russian championship 2014/2015 (Add new icon for SKA-Energiya).
+Update: UEFA Champions League 2014/2015 (Semi-final: 1st leg).
+Update: UEFA Europa League 2014/2015 (Quarter-finals: 2nd leg).
+Update: UEFA Champions League 2014/2015 (Round of 16: 2nd leg).
+Update: UEFA Europa League 2014/2015 (Round 1).
+Update: UEFA Champions League 2014/2015 (Groups A, B, C, D: Round 3).
+Update: UEFA Europa League 2014/2015 (Group A: Round 1).
+Update: UEFA Europa League 2014/2015 (Add new icons).
+Update: European qualifying tournaments (23.03.2014).
+Update: FIFA World Cup 2014 (Group A: Round 1).
+Update: UEFA Euro 2016 (Final).
 ```
 
 ### Pull requests
 Pull requests must contain only the first two parts of the commit's name, such as:
 ```
-Update: European championships 2013/2014.
-Update: Russian championship 2013/2014, UEFA Europa League 2013/2014.
+Update: European championships 2014/2015.
+Update: Russian championship 2014/2015, UEFA Europa League 2014/2015.
 ```
