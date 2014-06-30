@@ -5,6 +5,7 @@ One commit should affect only one file.
 Commit's name must start with action that it determines:
 * `Add:`
 * `Update:`
+* `Additional update:`
 * `Remove:`
 
 After that you must to write unique filename to which your commit refers, for example:
