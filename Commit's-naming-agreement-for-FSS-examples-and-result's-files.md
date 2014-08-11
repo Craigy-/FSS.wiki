@@ -26,7 +26,7 @@ Add: UEFA Champions League 2014/2015.
 Add: European qualifying tournaments (UEFA Euro 2016).
 Add: Complete results 2014/2015.
 Update: Complete results 2014/2015.
-Update: European championships 2014/2015 (England: Rounds 1-2; Spain: Super Cup 2013, Round 28).
+Update: European championships 2014/2015 (England: Rounds 1-2; Spain: Super Cup, Round 28).
 Update: European championships 2014/2015 (England: Round 30; Spain: Round 28; Germany: Rounds 26-27; Italy: Round 29; France: Round 30; Portugal: Round 16).
 Update: European championships 2014/2015 (England: duplicate names fix).
 Update: Russian championship 2014/2015 (Round 27).
