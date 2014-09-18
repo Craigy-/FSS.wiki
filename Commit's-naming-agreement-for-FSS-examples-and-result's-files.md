@@ -32,7 +32,6 @@ Update: European championships 2014/2015 (England: duplicate names fix).
 Update: Russian championship 2014/2015 (Round 27).
 Update: Russian championship 2014/2015 (Play-offs).
 Update: Russian championship 2014/2015 (Duplicate name fix).
-Update: Russian championship 2014/2015 (Add new icon for SKA-Energiya).
 Update: UEFA Champions League 2014/2015 (Semi-final: 1st leg).
 Update: UEFA Europa League 2014/2015 (Quarter-finals: 2nd leg).
 Update: UEFA Champions League 2014/2015 (Round of 16: 2nd leg).
@@ -50,4 +49,5 @@ Pull requests must contain only the first two parts of the commit's name, such a
 ```
 Update: European championships 2014/2015.
 Update: Russian championship 2014/2015, UEFA Europa League 2014/2015.
+Update: Russian championship 2014/2015. Additional update: European championships 2014/2015.
 ```
