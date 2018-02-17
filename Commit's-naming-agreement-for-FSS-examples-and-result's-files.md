@@ -49,5 +49,6 @@ Pull requests must contain only the first two parts of the commit's name, such a
 ```
 Update: European championships 2015/2016.
 Update: Russian championship 2015/2016, UEFA Europa League 2015/2016.
-Update: Russian championship 2015/2016. Additional update: European championships 2015/2016.
+Update: Russian championship 2015/2016.
+Additional update: European championships 2015/2016.
 ```
